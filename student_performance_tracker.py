@@ -126,7 +126,7 @@ def export_summary():
                     json.dump(summary, report, indent=4)
                     print("\nSummary exported to student_summary.json.\n")
             else:
-                print("\nNo records to export.\n")11
+                print("\nNo records to export.\n")
     except FileNotFoundError:
         print("\nNo records found.\n")
 
